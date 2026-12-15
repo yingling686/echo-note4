@@ -26,3 +26,4 @@ desktop/auth.py
 desktop/fetch.py
 desktop/LICENSE
 desktop/Opus-COPYING.txt
+!docs/screens/*.png

@@ -2,13 +2,48 @@
 
 将 WithEcho 的待办、日记漫画、日常洞察和月课表显示在 NOTE4 上。可以选择 Windows 控制台或 NAS 常驻服务。同一台 NOTE4 同时只能连接一个服务，电脑预览模式可以与 NAS 并用。
 
+[Windows 下载与配置](#windows) · [NAS 部署](#nas--docker-compose) · [操作与判定](#操作与判定)
+
+## NOTE4 屏幕预览
+
+每张图展示一屏 400 × 300 的画面。日记漫画取自实际日记，其余文字和打卡记录均为虚构示例。
+
+| 待办清单 | 新待办提醒 |
+| --- | --- |
+| ![待办清单一页显示五条任务](docs/screens/tasks.png) | ![新待办提醒弹窗](docs/screens/alert.png) |
+| **日记漫画** | **日常** |
+| ![日记漫画第一屏](docs/screens/diary.png) | ![日常摘要末尾显示分类标签](docs/screens/daily.png) |
+| **月课表** | **今日进度 · Windows** |
+| ![月课表中的上课和待核对标记](docs/screens/classes.png) | ![晨间运动的当日进度](docs/screens/today.png) |
+| **本周统计 · Windows** | **月历打卡 · Windows** |
+| ![每日阅读时长柱状图](docs/screens/week.png) | ![晚间练习的月历打卡记录](docs/screens/month.png) |
+
 ## Windows
 
 在 [Releases](https://github.com/yingling686/echo-note4/releases) 下载 `EchoNOTE4-Windows.zip`，解压后运行 `EchoNOTE4.exe`。首次使用点击「登录 Echo」，在浏览器中授权。先预览版面，再输入 NOTE4 局域网地址并点击「连接设备」。如果正在运行 NAS 版，请先停止 NAS 项目。
 
 可独立开关版面和提醒，新增今日进度、本周统计、月历打卡三种模板，设置关键词、完成词、排除词、重复星期、时间窗口、单次或累计时长。示例默认关闭。详见 [Windows 使用说明](desktop/使用说明.md)。
 
-![打卡模板示例](desktop/templates.png)
+### 版面开关
+
+![控制台左侧预览待办清单，右侧选择参与轮播的版面](docs/screens/switches.png)
+
+<details>
+<summary>查看打卡页和课时设置</summary>
+
+### 打卡页
+
+![打卡页列表与本周统计预览](docs/screens/habits.png)
+
+### 课时设置
+
+![八节课的时段设置与月课表预览](docs/screens/periods.png)
+
+| 自定义打卡规则 | 单节课规则 |
+| --- | --- |
+| ![设置每日阅读的关键词、时段和时长](docs/screens/rule.png) | ![调整单节课和跨节的打卡时长](docs/screens/period-rule.png) |
+
+</details>
 
 ## NAS / Docker Compose
 
