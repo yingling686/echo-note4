@@ -1,0 +1,15 @@
+services:
+  echo-note4:
+    build: .
+    network_mode: host
+    restart: unless-stopped
+    init: true
+    environment:
+      NOTE4_TARGET: ${NOTE4_TARGET:?Set NOTE4_TARGET in .env}
+    volumes:
+      - ${ECHO_HOME:-./private}:/private
+      - ${SCHEDULE_FILE:-./schedule.json}:/app/schedule.json:ro
+    logging:
+      options:
+        max-size: "2m"
+        max-file: "2"

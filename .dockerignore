@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!app.py
+!auth.py
+!fetch.py
+!schedule.json
+!sdk/
+!sdk/**
+sdk/target/

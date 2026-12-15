@@ -1,0 +1,4 @@
+[profile.dev.package.audiopus_sys]
+opt-level = 1
+[profile.test.package.audiopus_sys]
+opt-level = 1
