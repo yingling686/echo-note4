@@ -1,0 +1,8 @@
+/build/
+/main/assets/
+/main/secrets.h
+/main/marks_seed.h
+*.otf
+*.pem
+*.bin
+sdkconfig.old

@@ -1,8 +1,14 @@
 # Echo × NOTE4
 
-将 WithEcho 的待办、日记漫画、日常洞察和月课表显示在 NOTE4 上。可以选择 Windows 控制台或 NAS 常驻服务。同一台 NOTE4 同时只能连接一个服务，电脑预览模式可以与 NAS 并用。
+将 WithEcho 的待办、日记漫画、日常洞察和月课表显示在 NOTE4 上。可使用 Windows 控制台、NAS 常驻服务，或直接在黑白 NOTE4 上运行独立固件。使用原厂推送时，同一台设备只连接一个服务，电脑预览模式可以与 NAS 并用。
 
-[Windows 下载与配置](#windows) · [NAS 部署](#nas--docker-compose) · [操作与判定](#操作与判定)
+[独立固件](firmware/README.md) · [Windows 下载与配置](#windows) · [NAS 部署](#nas--docker-compose) · [操作与判定](#操作与判定)
+
+## 独立固件
+
+[下载首装或升级包](https://github.com/yingling686/echo-note4/releases/tag/firmware-2026.12.23) · [查看安装步骤、六个版面和源码](firmware/README.md)
+
+适用于 ZECTRIX NOTE4 黑白屏 ESP32-S3 N16R8，设备直接连接 WithEcho。支持两分钟轮播、月课表待核、奇门排盘、充电指示和电池夜间深睡。**不适用于 NOTE4C。首装会覆盖原厂系统及设备数据，请先完整备份。** 希望继续使用原厂局域网推送的用户可选择下面的 Windows 或 NAS 版。
 
 ## NOTE4 屏幕预览
 
@@ -20,7 +26,7 @@
 
 ## Windows
 
-在 [Releases](https://github.com/yingling686/echo-note4/releases) 下载 `EchoNOTE4-Windows.zip`，解压后运行 `EchoNOTE4.exe`。首次使用点击「登录 Echo」，在浏览器中授权。先预览版面，再输入 NOTE4 局域网地址并点击「连接设备」。如果正在运行 NAS 版，请先停止 NAS 项目。
+在 [Windows 与 NAS 发布页](https://github.com/yingling686/echo-note4/releases/tag/v1.0.0) 下载 `EchoNOTE4-Windows.zip`，解压后运行 `EchoNOTE4.exe`。首次使用点击「登录 Echo」，在浏览器中授权。先预览版面，再输入 NOTE4 局域网地址并点击「连接设备」。如果正在运行 NAS 版，请先停止 NAS 项目。
 
 可独立开关版面和提醒，新增今日进度、本周统计、月历打卡三种模板，设置关键词、完成词、排除词、重复星期、时间窗口、单次或累计时长。示例默认关闭。详见 [Windows 使用说明](desktop/使用说明.md)。
 
